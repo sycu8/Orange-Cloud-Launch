@@ -1,12 +1,14 @@
 # OCLaunch
 
-**Build. Review. Improve.**
+[**Open OCLaunch**](https://launch.orangecloud.vn/) &nbsp; · &nbsp; [Quick start (local)](#quick-start-local) · [Documentation](#documentation) · [Scripts](#scripts)
 
-OCLaunch helps solo founders turn product feedback into reviewed improvements and better releases.
+OCLaunch helps founders collect product feedback, review proposed improvements and track releases on Cloudflare Workers.
 
-Production: `https://launch.orangecloud.vn`  
-Staging: `https://launch-staging.orangecloud.vn`  
-Parent brand: Orangecloud / `orangecloud.vn`
+Ghi nhận phản hồi, chọn thay đổi cần làm và theo dõi bản phát hành của từng sản phẩm.
+
+> **Try it** · Follow one piece of feedback from a user report through review to the release that addresses it.
+
+[Staging](https://launch-staging.orangecloud.vn/) · [Orange Cloud](https://orangecloud.vn/)
 
 ## Stack
 
